@@ -891,7 +891,7 @@
   </div>
 
   <script>
-    const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwVaPC_1yIhHv-rF1xQ7s9NnW3DyCMZRLP-m1WDsl7b9LTW9e8VLsJ17r_ucEwxdi5Njg/exec";
+    const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwOKhR2ZqmS54SfQbr-F5W1TZ9h3tCXYrIMPQ5ydQrdiRyMNbFzXkCEiX-jSKkyinCk/exec";
 
     const ADMIN_TC = "12544424006";
     const ADMIN_PASS = "394397";
