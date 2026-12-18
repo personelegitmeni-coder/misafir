@@ -7,7 +7,7 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="İtfaiye Portal-A" />
   <meta name="mobile-web-app-capable" content="yes" />
-  <title>Murat ORTAÇ İtfaiye Portal-A • Misafir Girişi</title>
+  <title>Murat ORTAÇ İtfaiye Portal • Misafir Girişi</title>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
@@ -335,31 +335,6 @@
     .action-btn.login-redirect-action { background: #0f172a; color: #fbbf24; border-color: #0f172a; }
     .action-btn.login-redirect-action:hover { background: #b91c1c; color: #ffffff; border-color: #b91c1c; }
 
-    /* ÜST BİLDİRİM ŞERİDİ (15 SANİYE GÖRÜNÜR) */
-    #top-announcement-banner {
-      display: none;
-      position: relative;
-      background: linear-gradient(90deg, #991b1b 0%, #dc2626 55%, #b45309 100%);
-      color: #ffffff;
-      padding: 10px 14px;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      z-index: 28;
-      box-shadow: 0 6px 18px rgba(153, 27, 27, 0.28);
-      border-bottom: 2px solid #fbbf24;
-    }
-
-    .banner-left { display: flex; align-items: center; gap: 10px; min-width: 0; flex: 1; }
-    .banner-icon { width: 30px; height: 30px; border-radius: 9px; background: rgba(255, 255, 255, 0.18); color: #fde047; display: flex; align-items: center; justify-content: center; font-size: 14px; flex-shrink: 0; }
-    .banner-content { min-width: 0; flex: 1; }
-    .banner-tag { font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; color: #fde047; }
-    .banner-text { font-size: 12.5px; font-weight: 700; color: #ffffff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-top: 1px; }
-    .banner-right { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
-    .banner-timer-pill { background: rgba(15, 23, 42, 0.45); border: 1px solid rgba(255, 255, 255, 0.25); color: #fde047; font-size: 11px; font-weight: 800; padding: 4px 8px; border-radius: 999px; white-space: nowrap; }
-    .banner-close-btn { background: rgba(15, 23, 42, 0.35); color: #ffffff; border: none; width: 28px; height: 28px; border-radius: 8px; cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 13px; }
-    .banner-progress-bar { position: absolute; left: 0; bottom: 0; height: 3px; background: #fde047; width: 100%; transition: width 1s linear; }
-
     /* İÇERİK GÖRÜNTÜLEYİCİ */
     .content-viewer {
       flex: 1;
@@ -487,6 +462,45 @@
     .j-btn-light { background: #f1f5f9; color: #1e293b; border: 1px solid #cbd5e1; }
     .j-btn-sm { padding: 6px 10px; min-height: 32px; font-size: 11.5px; border-radius: 8px; }
 
+    /* BİLGİLENDİRME METNİ KARTI */
+    .info-notice-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-top: 4px solid #0284c7;
+      border-radius: 16px;
+      padding: 20px 22px;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      color: #1e293b;
+      font-size: 14px;
+      line-height: 1.65;
+    }
+    .info-notice-warning {
+      background: #fef2f2;
+      border: 1px solid #fecaca;
+      border-left: 4px solid var(--fire-red);
+      border-radius: 12px;
+      padding: 14px 16px;
+      color: #7f1d1d;
+      font-weight: 600;
+    }
+    .info-notice-whatsapp {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #16a34a;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 10px 16px;
+      border-radius: 11px;
+      font-weight: 800;
+      font-size: 13px;
+      align-self: flex-start;
+      box-shadow: 0 4px 12px rgba(22, 163, 74, 0.25);
+    }
+
     /* HİDRANT HARİTA */
     #hydrant-map-container { width: 100%; height: 420px; border-radius: 14px; border: 1.5px solid #cbd5e1; overflow: hidden; z-index: 1; background: #e2e8f0; }
     .hydrant-pin-marker { background: transparent; border: none; }
@@ -542,8 +556,7 @@
     .modal-box { background: #ffffff; width: 100%; max-width: 440px; border-radius: 16px; padding: 20px; text-align: center; box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35); border-top: 5px solid var(--fire-red); max-height: 90vh; overflow-y: auto; }
 
     body.fullscreen-mode .sidebar,
-    body.fullscreen-mode .top-bar,
-    body.fullscreen-mode #top-announcement-banner { display: none !important; }
+    body.fullscreen-mode .top-bar { display: none !important; }
     body.fullscreen-mode .content-viewer { position: fixed; inset: 0; height: 100dvh; width: 100vw; z-index: 1500; }
     #exit-fullscreen-btn { display: none; position: fixed; bottom: calc(16px + var(--safe-bottom)); right: calc(16px + var(--safe-right)); z-index: 2000; background: var(--sidebar-bg); color: #fff; border: 2px solid var(--fire-amber); padding: 10px 15px; border-radius: 999px; font-size: 12.5px; font-weight: 700; cursor: pointer; align-items: center; gap: 7px; box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4); }
     body.fullscreen-mode #exit-fullscreen-btn { display: flex; }
@@ -606,7 +619,7 @@
         <div class="brand-logo"><i class="fa-solid fa-fire-flame-curved"></i></div>
         <div class="brand-title">
           <h1>Murat ORTAÇ</h1>
-          <span>İtfaiye Portal-A</span>
+          <span>İtfaiye Misafir Portalı</span>
         </div>
       </div>
 
@@ -638,34 +651,16 @@
         </div>
         <div class="top-actions" id="top-right-actions">
           <a href="https://personelegitmeni-coder.github.io/mrtortc/" class="action-btn login-redirect-action" title="Şifreli Ekrana Giriş">
-            <i class="fa-solid fa-lock"></i> <span>Şifreli Ekrana Giriş</span>
+            <i class="fa-solid fa-lock"></i> <span>A Vardiyası Kullanıcı Giriş Ekranı</span>
           </a>
-          <button type="button" class="action-btn" onclick="syncAllFromSheet(true)" title="Google Sheet ile Senkronize Et">
-            <i class="fa-solid fa-rotate"></i> <span>Senkronize</span>
+          <button type="button" class="action-btn" onclick="syncAllFromSheet()" title="Google Sheet ile Senkronize Et">
+            <i class="fa-solid fa-rotate"></i> <span>Sayfayı Yenile</span>
           </button>
           <button type="button" class="action-btn primary-action" onclick="toggleFullscreenMode()" title="Tüm Ekrana Yay">
             <i class="fa-solid fa-expand"></i> <span>Geniş Ekran</span>
           </button>
         </div>
       </header>
-
-      <!-- ÜST BİLDİRİM ŞERİDİ (15 SANİYE) -->
-      <div id="top-announcement-banner">
-        <div class="banner-left">
-          <div class="banner-icon"><i class="fa-solid fa-bullhorn"></i></div>
-          <div class="banner-content">
-            <div class="banner-tag"><i class="fa-solid fa-bell"></i> YENİ DUYURU • VARDİYA AMİRİ MURAT ORTAÇ</div>
-            <div class="banner-text" id="banner-announcement-text">Duyuru yükleniyor...</div>
-          </div>
-        </div>
-        <div class="banner-right">
-          <span class="banner-timer-pill" id="banner-countdown">15 sn</span>
-          <button type="button" class="banner-close-btn" onclick="hideTopAnnouncementBanner()" title="Bildirimi Kapat">
-            <i class="fa-solid fa-xmark"></i>
-          </button>
-        </div>
-        <div class="banner-progress-bar" id="banner-progress-bar"></div>
-      </div>
 
       <div class="content-viewer">
         <!-- 1. ANA EKRAN KARTLARI -->
@@ -677,7 +672,7 @@
                 <div class="fire-emblem"><i class="fa-solid fa-fire-flame-curved"></i></div>
                 <div>
                   <div class="hero-badge"><span class="dot"></span> MİSAFİR GİRİŞİ • SALT OKUNUR GÖRÜNÜM</div>
-                  <h2 class="hero-title">A Vardiyası İtfaiye Komuta & Operasyon Portalı</h2>
+                  <h2 class="hero-title"> Misafir İtfaiye Komuta & Operasyon Portalı</h2>
                   <p class="hero-sub">Vardiya Amiri <strong>Murat ORTAÇ</strong> • <span id="sync-status-label">Google Sheet Senkronizasyonu Hazır</span></p>
                 </div>
               </div>
@@ -721,7 +716,32 @@
           </div>
         </div>
 
-        <!-- 2. ACİL DURUM TELEFONLARI EKRANI -->
+        <!-- 2. BİLGİLENDİRME EKRANI -->
+        <div id="info-view" class="view-panel">
+          <div class="panel-wrapper" style="max-width: 900px;">
+            <div class="java-card">
+              <div class="java-card-header" style="margin-bottom: 0; padding-bottom: 0; border-bottom: none;">
+                <div class="java-card-title"><i class="fa-solid fa-circle-info"></i> BİLGİLENDİRME</div>
+                <span class="badge-aktif">AOSB İTFAİYE</span>
+              </div>
+            </div>
+            <div class="info-notice-card">
+              <p><strong>Değerli AOSB İtfaiye Ekip Arkadaşlarım,</strong></p>
+              <p>Bu site, sizlere yardımcı olmak ve çalışmalarınızı kolaylaştırmak amacıyla hazırlanmıştır.</p>
+              <p>Sitede yer alan Firmalar bölümündeki konum bilgileri henüz tamamen güncellenmemiştir. Bu nedenle bazı konumlar hatalı veya eksik gösterilebilir. Firma konumlarının güncellenmesine yönelik çalışmalar devam etmektedir.</p>
+              <p>Bu süreçte firmaların isimlerini esas almanızı, konum butonuna tıklamanız hâlinde ise açılan yönlendirme ekranını takip ederek konumun doğruluğunu sahada teyit etmenizi önemle rica ederim. Yeni Firma eklemek isterseniz 05323943946 numaralı telefona whatsap üzerinden bilgilendirme mesajı atabilirsiniz. Teyit sonrası firmalar sekmesinde yer alacaktır.</p>
+              <div class="info-notice-warning">
+                <strong>Önemli Not:</strong> Sitede yer alan bilgilerin kullanımından veya hatalı konum yönlendirmelerinden kaynaklanabilecek olumsuzluklarda site yönetimi herhangi bir sorumluluk kabul etmemektedir. Gerekli kontrollerin yapılması kullanıcıların sorumluluğundadır.
+              </div>
+              <p>Bilgilerinize sunar, tüm ekip arkadaşlarıma iyi çalışmalar dilerim.</p>
+              <a href="https://wa.me/905323943946?text=Merhaba%20Murat%20Amirim%2C%20yeni%20firma%20bilgisi%20payla%C5%9Fmak%20istiyorum." target="_blank" rel="noopener noreferrer" class="info-notice-whatsapp">
+                <i class="fa-brands fa-whatsapp"></i> WhatsApp ile Yeni Firma Bildir (0532 394 39 46)
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. ACİL DURUM TELEFONLARI EKRANI -->
         <div id="emergency-phones-view" class="view-panel">
           <div class="panel-wrapper" style="max-width: 600px;">
             <div class="java-card">
@@ -747,12 +767,12 @@
           </div>
         </div>
 
-        <!-- 3. DİNAMİK MODÜL GÖRÜNÜM EKRANI -->
+        <!-- 4. DİNAMİK MODÜL GÖRÜNÜM EKRANI -->
         <div id="module-workspace-view" class="view-panel">
           <div class="panel-wrapper" id="module-workspace-content"></div>
         </div>
 
-        <!-- 4. SİTE İÇİ ÖZEL SEKME EKRANI (IFRAME) -->
+        <!-- 5. SİTE İÇİ ÖZEL SEKME EKRANI (IFRAME) -->
         <div id="custom-tab-view" class="view-panel iframe-panel">
           <div class="custom-tab-shell">
             <div class="custom-tab-bar">
@@ -770,7 +790,7 @@
           </div>
         </div>
 
-        <!-- 5. ADMIN PANELİ -->
+        <!-- 6. ADMIN PANELİ -->
         <div id="admin-view" class="view-panel">
           <div class="panel-wrapper" style="max-width: 1220px;">
             <div id="admin-login-box" class="admin-card" style="max-width: 420px; margin: 20px auto;">
@@ -877,7 +897,7 @@
     const ADMIN_PASS = "394397";
 
     const GUEST_TABS = [
-      "ANA EKRAN", "FİRMALAR", "HİDRANT", "SUNUMLAR", "ACİL DURUM TELEFONLARI"
+      "ANA EKRAN", "FİRMALAR", "HİDRANT", "SUNUMLAR", "ACİL DURUM TELEFONLARI", "BİLGİLENDİRME"
     ];
 
     const baseMenuItems = [
@@ -885,7 +905,8 @@
       { key: "FİRMALAR", title: "FİRMALAR", moduleKey: "Firmalar", icon: "fa-building", desc: "Firma kayıtları tablosu ve arama ekranı", accent: "#dc2626", soft: "#fef2f2" },
       { key: "HİDRANT", title: "HİDRANT", moduleKey: "Hidrant", icon: "fa-faucet-drip", desc: "Mevcut konuma en yakın 5 faal hidrant haritası", accent: "#0284c7", soft: "#f0f9ff" },
       { key: "SUNUMLAR", title: "SUNUMLAR", moduleKey: "Sunumlar", icon: "fa-person-chalkboard", desc: "Sunumlar kayıt tablosu ve arama ekranı", accent: "#7c3aed", soft: "#f5f3ff" },
-      { key: "ACİL DURUM TELEFONLARI", title: "ACİL DURUM TELEFONLARI", isEmergencyPhones: true, icon: "fa-phone-volume", desc: "AOSB ihbar, vardiya, jandarma, OSGB ve birim hatları", accent: "#dc2626", soft: "#fef2f2" }
+      { key: "ACİL DURUM TELEFONLARI", title: "ACİL DURUM TELEFONLARI", isEmergencyPhones: true, icon: "fa-phone-volume", desc: "AOSB ihbar, vardiya, jandarma, OSGB ve birim hatları", accent: "#dc2626", soft: "#fef2f2" },
+      { key: "BİLGİLENDİRME", title: "BİLGİLENDİRME", isInfo: true, icon: "fa-circle-info", desc: "Firma konumları, WhatsApp bildirim ve sorumluluk notu", accent: "#0284c7", soft: "#f0f9ff" }
     ];
 
     let state = {
@@ -893,14 +914,12 @@
       personnel: [],
       customTabs: [],
       logs: [],
-      announcements: [],
       modules: { Firmalar: [], Hidrant: [], Sunumlar: [] }
     };
 
     let isAdminAuthenticated = false;
     let activeModuleKey = null;
     let activeCustomTabObj = null;
-    let bannerCountdownInterval = null;
     let navigationHistory = [{ type: "tab", key: "ANA EKRAN" }];
     let isGoingBack = false;
 
@@ -910,6 +929,15 @@
     let hydrantUserLayer = null;
     let hydrantMarkersByRow = {};
     let userCurrentCoords = null;
+
+    function normalizeSearchText(val) {
+      return String(val ?? "")
+        .replace(/\u0130/g, "i")
+        .replace(/i\u0307/g, "i")
+        .replace(/I/g, "ı")
+        .toLocaleLowerCase("tr-TR")
+        .trim();
+    }
 
     function formatDateTR(d) {
       const date = d instanceof Date ? d : new Date(d || Date.now());
@@ -1038,7 +1066,6 @@
       if (Array.isArray(data.personnel)) state.personnel = data.personnel;
       if (Array.isArray(data.customTabs)) state.customTabs = data.customTabs;
       if (Array.isArray(data.logs)) state.logs = data.logs;
-      if (Array.isArray(data.announcements)) state.announcements = data.announcements;
       if (data.modules && typeof data.modules === "object") {
         ["Firmalar", "Hidrant", "Sunumlar"].forEach(k => {
           if (Array.isArray(data.modules[k])) state.modules[k] = data.modules[k];
@@ -1050,7 +1077,7 @@
       if (activeModuleKey) renderModuleWorkspace(activeModuleKey);
     }
 
-    async function syncAllFromSheet(showBannerIfNew) {
+    async function syncAllFromSheet() {
       const lbl = document.getElementById("sync-status-label");
       if (!hasBackend()) {
         if (lbl) lbl.innerText = "Yerel Mod • Google Sheet URL Bağlı";
@@ -1063,14 +1090,6 @@
         if (data && data.ok) {
           applyServerData(data);
           if (lbl) lbl.innerText = `Google Sheet Senkronize (${formatTimeTR(new Date())})`;
-          if (state.announcements.length > 0) {
-            const latest = state.announcements[0];
-            const lastId = sessionStorage.getItem("portal_last_banner_id");
-            if (showBannerIfNew || String(latest.id) !== String(lastId)) {
-              sessionStorage.setItem("portal_last_banner_id", String(latest.id));
-              showTopAnnouncementBanner(latest);
-            }
-          }
         }
       } catch (e) {
         if (lbl) lbl.innerText = "Bağlantı Bekleniyor";
@@ -1082,7 +1101,7 @@
       renderMenu();
       renderHomeCards();
       openTabByKey("ANA EKRAN", true);
-      await syncAllFromSheet(false);
+      await syncAllFromSheet();
     };
 
     function startLiveClock() {
@@ -1172,6 +1191,9 @@
       if (item.isHome) {
         activeModuleKey = null; activeCustomTabObj = null;
         document.getElementById("home-dashboard").style.display = "block";
+      } else if (item.isInfo) {
+        activeModuleKey = null; activeCustomTabObj = null;
+        document.getElementById("info-view").style.display = "block";
       } else if (item.isEmergencyPhones) {
         activeModuleKey = null; activeCustomTabObj = null;
         document.getElementById("emergency-phones-view").style.display = "block";
@@ -1243,21 +1265,6 @@
       }
     }
 
-    function showTopAnnouncementBanner(ann) {
-      const banner = document.getElementById("top-announcement-banner");
-      const textEl = document.getElementById("banner-announcement-text");
-      const countEl = document.getElementById("banner-countdown");
-      const barEl = document.getElementById("banner-progress-bar");
-      if (!banner || !ann) return;
-      if (bannerCountdownInterval) clearInterval(bannerCountdownInterval);
-      textEl.innerText = ann.content ? `${ann.title}: ${ann.content}` : ann.title;
-      let rem = 15; countEl.innerText = `${rem} sn`;
-      barEl.style.transition = "none"; barEl.style.width = "100%"; banner.style.display = "flex";
-      requestAnimationFrame(() => requestAnimationFrame(() => { barEl.style.transition = "width 15s linear"; barEl.style.width = "0%"; }));
-      bannerCountdownInterval = setInterval(() => { rem -= 1; if (rem <= 0) hideTopAnnouncementBanner(); else countEl.innerText = `${rem} sn`; }, 1000);
-    }
-    function hideTopAnnouncementBanner() { if (bannerCountdownInterval) { clearInterval(bannerCountdownInterval); bannerCountdownInterval = null; } document.getElementById("top-announcement-banner").style.display = "none"; }
-
     /* ADMIN PANELİ */
     function loginAdmin() {
       const u = document.getElementById("admin-user").value.trim();
@@ -1268,7 +1275,7 @@
         err.style.display = "none";
         document.getElementById("admin-login-box").style.display = "none";
         document.getElementById("admin-dashboard").style.display = "flex";
-        syncAllFromSheet(false); renderAdminPanel();
+        syncAllFromSheet(); renderAdminPanel();
       } else { err.style.display = "block"; }
     }
     function logoutAdmin() {
@@ -1445,7 +1452,7 @@
           </div>
 
           <div class="filter-bar-java">
-            <input type="text" id="modSearchInput" class="java-input" placeholder="Tabloda ara..." oninput="renderModuleTable('${moduleKey}')" />
+            <input type="text" id="modSearchInput" class="java-input" placeholder="Tabloda ara (büyük/küçük harf fark etmez)..." oninput="renderModuleTable('${moduleKey}')" />
             <button type="button" class="j-btn j-btn-light j-btn-sm" onclick="resetModuleFilters('${moduleKey}')">Temizle</button>
           </div>
 
@@ -1586,12 +1593,15 @@
     }
 
     function getFilteredModuleRecords(moduleKey) {
-      const q = (document.getElementById("modSearchInput")?.value || "").toLowerCase().trim();
+      const q = normalizeSearchText(document.getElementById("modSearchInput")?.value || "");
       const list = (state.modules[moduleKey] || []).slice().reverse();
       if (!q) return list;
       const cfg = MODULE_CONFIGS[moduleKey];
       const cols = cfg ? cfg.columns : [];
-      return list.filter(r => cols.map(c => String(r[c] ?? "")).join(" ").toLowerCase().includes(q));
+      return list.filter(r => {
+        const haystack = normalizeSearchText(cols.map(c => r[c] ?? "").join(" "));
+        return haystack.includes(q);
+      });
     }
 
     function renderModuleTable(moduleKey) {
